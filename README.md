@@ -68,7 +68,7 @@ Three principles guide everything I ship:
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Debugging is twice as hard as writing the code in the first place." — Brian Kernighan
+> "Fix the cause, not the symptom." — Steve Maguire
 <!--QUOTE-END-->
 
 ## GitHub stats
