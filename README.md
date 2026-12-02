@@ -68,7 +68,7 @@ Three principles guide everything I ship:
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Fix the cause, not the symptom." — Steve Maguire
+> "Deleted code is debugged code." — Jeff Sickel
 <!--QUOTE-END-->
 
 ## GitHub stats
