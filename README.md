@@ -68,7 +68,7 @@ Three principles guide everything I ship:
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Deleted code is debugged code." — Jeff Sickel
+> "The best error message is the one that never shows up." — Thomas Fuchs
 <!--QUOTE-END-->
 
 ## GitHub stats
