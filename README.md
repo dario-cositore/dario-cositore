@@ -68,7 +68,7 @@ Three principles guide everything I ship:
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "The best error message is the one that never shows up." — Thomas Fuchs
+> "Make it work, make it right, make it fast." — Kent Beck
 <!--QUOTE-END-->
 
 ## GitHub stats
