@@ -68,7 +68,7 @@ Three principles guide everything I ship:
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Make it work, make it right, make it fast." — Kent Beck
+> "Fix the cause, not the symptom." — Steve Maguire
 <!--QUOTE-END-->
 
 ## GitHub stats
