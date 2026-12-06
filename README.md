@@ -68,7 +68,7 @@ Three principles guide everything I ship:
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Fix the cause, not the symptom." — Steve Maguire
+> "Talk is cheap. Show me the code." — Linus Torvalds
 <!--QUOTE-END-->
 
 ## GitHub stats
