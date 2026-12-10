@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/dario-cositore/dario-cositore/main/assets/banner.gif" width="900" alt="A pixel-art office: the desk, the kitchen and the CEO's office, with a small character walking between them" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/dario-cositore/dario-cositore/main/assets/dario.png" width="150" alt="Dario Cositore" />
 </p>
 
@@ -97,9 +101,7 @@ Three rules guide what I ship:
 
 [**Office Hustle**](https://dario-cositore.github.io/dario-cositore/office-game/), a tiny HTML5 game. Run the office, type, caffeinate, yell "AI ENABLEMEEEEENT!", ship. Arrow keys and E.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dario-cositore/dario-cositore/main/assets/office.gif" alt="Office Hustle" width="720" />
-</p>
+The pixel office at the top of this page is the game's office, cropped into a banner.
 
 ## Quote of the day
 
