@@ -110,12 +110,16 @@ Three rules guide what I ship:
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dario-cositore&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dario-cositore&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dario-cositore&theme=tokyonight" alt="GitHub profile summary" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dario-cositore&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dario-cositore&theme=tokyonight" alt="Languages by commit" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dario-cositore&theme=tokyonight&utcOffset=1" alt="Commits by hour" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dario-cositore&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## Connect
