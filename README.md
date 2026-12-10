@@ -1,16 +1,17 @@
-<table>
-  <tr>
-    <td width="220" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/dario-cositore/dario-cositore/main/assets/dario.png" width="175" alt="Dario Cositore" />
-    </td>
-    <td valign="middle">
-      <h3>Dario Cositore</h3>
-      <p><b>AI enablement leader and official Mach 1 partner</b><br />
-      Milan, Italy. Working across Europe and the US.</p>
-      <p>I design and deploy AI agents for sales intake, customer support and operations, then train the team that runs them. The work plugs into the CRM, helpdesk and inbox a company already pays for, and anything that reaches a customer waits at a human approval gate.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dario-cositore/dario-cositore/main/assets/dario.png" width="150" alt="Dario Cositore" />
+</p>
+
+<h3 align="center">Dario Cositore</h3>
+
+<p align="center">
+  <b>AI enablement leader and official Mach 1 partner</b><br />
+  <sub>Milan, Italy · working across Europe and the US</sub>
+</p>
+
+<p align="center">
+  I design and deploy AI agents for sales intake, customer support and operations, then train the team that runs them. The work plugs into the CRM, helpdesk and inbox a company already pays for, and anything that reaches a customer waits at a human approval gate.
+</p>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
@@ -22,6 +23,7 @@
   <a href="https://dariocositore.com"><img src="https://img.shields.io/badge/Website-dariocositore.com-0B3558?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
   <a href="https://dariocositore.com/mach1/"><img src="https://img.shields.io/badge/Mach%201-Official%20Partner-C44B32?style=for-the-badge" alt="Official Mach 1 partner" /></a>
   <a href="https://www.linkedin.com/in/dario-cositore/"><img src="https://img.shields.io/badge/LinkedIn-Dario%20Cositore-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <br />
   <a href="https://x.com/DarioCositore"><img src="https://img.shields.io/badge/X-@DarioCositore-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:dario@dariocositore.com"><img src="https://img.shields.io/badge/email-dario%40dariocositore.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -141,5 +143,5 @@ Open to Mach 1 engagements, consulting, and hard problems around AI agents, MCP,
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3558,100:C44B32&height=100&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3558,100:005AD6&height=100&section=footer" alt="footer" />
 </p>
