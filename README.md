@@ -78,7 +78,6 @@ Three rules guide what I ship:
 | [**mach1-tower-setup**](https://github.com/dario-cositore/mach1-tower-setup) | Agent skill that installs and refreshes a Mach 1 Tower workspace in ChatGPT Work, Codex, OpenCode, Claude Cowork and Claude Code. | Markdown |
 | [**gapfeed-backend**](https://github.com/dario-cositore/gapfeed-backend) | Agents read public forums around the clock and cluster repeated complaints into market gaps. | Python |
 | [**website-to-skill**](https://github.com/dario-cositore/website-to-skill) | Turn any website into a Hermes Agent Skill or OpenClaw Agent Package. | Python |
-| [**durable-workflows**](https://github.com/dario-cositore/durable-workflows) | Mistral-style durable execution for OpenClaw. Tasks survive crashes and restarts. | JavaScript |
 | [**elitza-workshop**](https://github.com/dario-cositore/elitza-workshop) | Agent installer and hub for OpenClaw and Hermes Agent. | JavaScript |
 | [**gci-browser**](https://github.com/dario-cositore/gci-browser) | Browser remake of a retired team shooter, built from a legally owned game copy. The map geometry, textures and engine are reverse-engineered. | Python |
 | [**OpenConnect**](https://github.com/dario-cositore/OpenConnect) | Turn any webpage into an MCP connector. *(on hold)* | Python |
