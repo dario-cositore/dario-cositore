@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Optimism is an occupational hazard of programming: feedback is the treatment." by Kent Beck
+> "Fix the cause, not the symptom." by Steve Maguire
 <!--QUOTE-END-->
 
 ## GitHub stats
