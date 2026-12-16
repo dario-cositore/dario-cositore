@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Deleted code is debugged code." by Jeff Sickel
+> "If you don't finish, nothing else matters." by Unknown
 <!--QUOTE-END-->
 
 ## GitHub stats
