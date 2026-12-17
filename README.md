@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "If you don't finish, nothing else matters." by Unknown
+> "Simplicity is the soul of efficiency." by Austin Freeman
 <!--QUOTE-END-->
 
 ## GitHub stats
