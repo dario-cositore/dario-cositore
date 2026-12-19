@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Debugging is twice as hard as writing the code in the first place." by Brian Kernighan
+> "The most important property of a program is whether it accomplishes the intention of its user." by C.A.R. Hoare
 <!--QUOTE-END-->
 
 ## GitHub stats
