@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "The most important property of a program is whether it accomplishes the intention of its user." by C.A.R. Hoare
+> "The only way to learn a new programming language is by writing programs in it." by Dennis Ritchie
 <!--QUOTE-END-->
 
 ## GitHub stats
