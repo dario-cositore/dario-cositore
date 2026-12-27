@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "The best error message is the one that never shows up." by Thomas Fuchs
+> "Good code is its own best documentation." by Steve McConnell
 <!--QUOTE-END-->
 
 ## GitHub stats
