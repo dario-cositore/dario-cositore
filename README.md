@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Good code is its own best documentation." by Steve McConnell
+> "Software is a great combination between artistry and engineering." by Bill Gates
 <!--QUOTE-END-->
 
 ## GitHub stats
