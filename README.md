@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Software is a great combination between artistry and engineering." by Bill Gates
+> "Debugging is twice as hard as writing the code in the first place." by Brian Kernighan
 <!--QUOTE-END-->
 
 ## GitHub stats
