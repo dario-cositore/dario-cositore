@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Debugging is twice as hard as writing the code in the first place." by Brian Kernighan
+> "Make it work, make it right, make it fast." by Kent Beck
 <!--QUOTE-END-->
 
 ## GitHub stats
