@@ -103,7 +103,7 @@ The pixel office at the top of this page is the game's office, cropped into a ba
 ## Quote of the day
 
 <!--QUOTE-START-->
-> "Make it work, make it right, make it fast." by Kent Beck
+> "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code." by Dan Salomon
 <!--QUOTE-END-->
 
 ## GitHub stats
